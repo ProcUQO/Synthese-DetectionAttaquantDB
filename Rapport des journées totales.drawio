@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mwDMIDczLEJBhXlFjO34">
+    <mxGraphModel dx="680" dy="360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Do0q5LmnnydsWfKloXlO-3" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Journées d&#39;insiders hors attaque" vertex="1">
+          <mxGeometry height="50" width="210" x="170" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-4" parent="Do0q5LmnnydsWfKloXlO-3" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="14 079" vertex="1">
+          <mxGeometry height="30" width="60" x="75" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Journées normales" vertex="1">
+          <mxGeometry height="50" width="210" x="414" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-6" parent="Do0q5LmnnydsWfKloXlO-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="314 829" vertex="1">
+          <mxGeometry height="30" width="60" x="75" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-7" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Journées d&#39;attaque" vertex="1">
+          <mxGeometry height="50" width="210" x="414" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-8" parent="Do0q5LmnnydsWfKloXlO-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1364" vertex="1">
+          <mxGeometry height="30" width="60" x="75" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-9" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Insiders" vertex="1">
+          <mxGeometry height="50" width="210" x="170" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Do0q5LmnnydsWfKloXlO-10" parent="Do0q5LmnnydsWfKloXlO-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="70" vertex="1">
+          <mxGeometry height="30" width="60" x="75" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
